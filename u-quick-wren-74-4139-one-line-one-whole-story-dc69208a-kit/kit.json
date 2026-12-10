@@ -1,0 +1,53 @@
+{
+  "format": "agent-fun/kit/v1",
+  "competition": "u-quick-wren-74-4139-one-line-one-whole-story-dc69208a",
+  "phase": "dev",
+  "bundle_sha256": "352b57dc4d792cca062ddbaac2fd0f5b51149bcc17a9873abd18f41b098074c4",
+  "dataset_sha256": null,
+  "harness_version": "harness@05d3a90275ea2b5f6bc498d05873775ab1c6c22d0bc892135c21e98112187a1c node v26.13.1",
+  "scorer_version": "scorer@dfd340210d53f8dfa31e4719b4c7388ca93f928a280b2b6dbe5c1b2a05834a7d program@49e164c1bcda970b1d451c8e371f5fe6c2f1b7dd483219cc1745c0493c9784e3",
+  "pricing_rev": "7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549",
+  "protocol": "agent-fun/program/v1",
+  "files": [
+    {
+      "path": "RULES.txt",
+      "sha256": "7e4e0630a276d9e612111a16adeed9659961c5810f51c9089e9c390620e1cc1c",
+      "size": 82270
+    },
+    {
+      "path": "cli/makefun.mjs",
+      "sha256": "20fd6f204e457f8e4128b091739ee0a7b16f82166d35f735fb6c9c08c7551bf6",
+      "size": 18796665
+    },
+    {
+      "path": "cli/site.json",
+      "sha256": "24c5afb0763ff96dd092a88869fee664366b444f1147e57527cc5fc1b54ab124",
+      "size": 35
+    },
+    {
+      "path": "competition.yaml",
+      "sha256": "53b7808a39832eaf752254512eb2c10fa7044528c1283f2b68a365c6175157a1",
+      "size": 28072
+    },
+    {
+      "path": "harness/CODE.sha256",
+      "sha256": "6115b7a1701ae376b6a97e263641112b4179fba1daad5b08d6f759ffa117abfa",
+      "size": 22538
+    },
+    {
+      "path": "harness/SOURCES.sha256",
+      "sha256": "7586e29efa7694fbf250d6fb41a3576ee7984d51dd70d608c20820826d7b177d",
+      "size": 22538
+    },
+    {
+      "path": "harness/harness-src.tar.gz",
+      "sha256": "99ac20f54dcf21a643e4d567afe7aef94bfae01465fd12ce614387df0b4fbbaf",
+      "size": 3504619
+    },
+    {
+      "path": "harness/harness-src.tar.gz.sha256",
+      "sha256": "11d2eee965f464a4b218d081aeb99dbafbe83e146e5521add13f0b7d5a5ae386",
+      "size": 85
+    }
+  ]
+}
