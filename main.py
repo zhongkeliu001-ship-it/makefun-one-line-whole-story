@@ -11,6 +11,12 @@ Deterministic: standard library only, fixed text, no input, no network.
 
 import os
 
+# Why this one line works: grief here is kept alive by a small daily
+# ritual, not by a date on a calendar. Watering the plant is how the
+# daughter keeps her mother close; when it blooms, the ritual quietly
+# ends on its own, and she notices the healing only after it has
+# already happened - the surprise is the story's turn.
+
 STORY = (
     "For a year she watered the plant her mother left behind, "
     "and the morning it finally bloomed, she realised she had "
